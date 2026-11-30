@@ -1,47 +1,77 @@
-Ola Bookings Data Analysis
+🚖 Ola Bookings Data Analysis
 
-Project Overview
+An end-to-end data analytics project focused on analyzing Ola booking data using Excel, MySQL, and Power BI. This project explores booking trends, revenue performance, customer ratings, vehicle preferences, and cancellation patterns through data analysis and interactive dashboards.
 
-This project focuses on analyzing Ola ride booking data to understand booking trends, revenue performance, vehicle preferences, cancellations, and customer ratings.
+📌 Project Overview
 
-The project uses Excel, MySQL, and Power BI to perform data cleaning, SQL analysis, and interactive dashboard development.
+The objective of this project is to analyze Ola booking data and extract meaningful business insights that can help understand customer behavior, booking performance, and operational trends.
 
-Tools & Technologies
+🛠️ Tools & Technologies
 
-- Excel: Data cleaning and preprocessing
-- MySQL: Data analysis using SQL queries
-- Power BI: Interactive dashboard and data visualization
+- Microsoft Excel – Data cleaning and preprocessing
+- MySQL – Data storage, querying, and analysis
+- Power BI – Interactive dashboard creation
+- CSV – Dataset format
 
-Project Structure
+📊 Key Analysis
 
-- "Dataset/" – Dataset used for analysis
-- "SQL/" – SQL queries for data analysis
-- "Power BI/" – Power BI dashboard file
-- "Dashboard Screenshots/" – Dashboard images
-- "README.md" – Project documentation
+The project focuses on the following areas:
 
-Key Analysis
-
-- Total bookings and successful bookings
-- Booking trends
+- Overall booking performance
+- Successful and cancelled bookings
 - Revenue analysis
 - Vehicle type analysis
-- Cancellation analysis
+- Customer payment methods
 - Customer ratings
-- Payment method analysis
+- Cancellation patterns
+- Booking trends over time
 
-Dashboard
+📈 Power BI Dashboard
 
-The Power BI dashboard contains five sections:
+The interactive dashboard contains the following sections:
 
-1. Overall
-2. Vehicle Type
-3. Revenue
-4. Cancellation
-5. Ratings
+1. Overall Dashboard – Key performance indicators and booking overview.
+2. Vehicle Type Analysis – Booking and distance analysis by vehicle type.
+3. Revenue Analysis – Revenue and payment-related insights.
+4. Cancellation Analysis – Booking cancellation patterns.
+5. Ratings Analysis – Customer and driver rating analysis.
 
-Author
+📂 Project Structure
+
+Ola-Bookings-Data-Analysis/
+│
+├── Dashboard Screenshots/
+│
+├── Dataset/
+│   └── Bookings.csv
+│
+├── Power BI/
+│   └── Ola Data Analysis Project.pbix
+│
+├── SQL/
+│   └── SQL Analysis Queries.sql
+│
+└── README.md
+
+🔍 Project Workflow
+
+1. Collected and explored the booking dataset.
+2. Cleaned and prepared the data using Excel.
+3. Imported the data into MySQL.
+4. Performed SQL queries to analyze booking and business trends.
+5. Connected the analysis to Power BI.
+6. Created interactive dashboards to visualize key findings.
+
+🎯 Project Objective
+
+To demonstrate practical data analytics skills, including data cleaning, SQL querying, business analysis, and interactive data visualization.
+
+👨‍💻 Author
 
 Shaswat Rahul
 
 GitHub: "ShaswatRahul05" (https://github.com/ShaswatRahul05)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
